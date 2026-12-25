@@ -1,0 +1,43 @@
+{
+  "name": "okship",
+  "version": "0.4.1",
+  "mcpName": "io.github.okship-hq/okship",
+  "description": "Agent-native SaaS launch control plane. AI runs init, doctor, deploy, audit, and launch; humans approve auth and high-risk gates.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/okship-hq/okship.git"
+  },
+  "homepage": "https://okship.vyrakit.com",
+  "bin": {
+    "okship": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "okship",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "cursor",
+    "deploy",
+    "vercel",
+    "saas",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.0",
+    "commander": "^14.0.0",
+    "zod": "^4.3.0"
+  }
+}

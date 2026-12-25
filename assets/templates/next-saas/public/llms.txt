@@ -1,0 +1,10 @@
+# {{brand}}
+
+> {{brand}} is a modern web application scaffolded and verified with okship.
+
+## Key Pages
+- [Home](https://{{domain}}/)
+- [Privacy Policy](https://{{domain}}/privacy)
+- [Terms of Service](https://{{domain}}/terms)
+- [Refund Policy](https://{{domain}}/refund)
+- [Health Check](https://{{domain}}/api/health)
